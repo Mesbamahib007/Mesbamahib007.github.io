@@ -4,7 +4,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal portfolio of Mesba Mahib, a Computer Science student learning cybersecurity.">
+
+  <meta name="description" content="Mesba Mahib's personal portfolio — Computer Science student and cybersecurity learner documenting practical labs, projects, and technical growth.">
+
+  <meta name="theme-color" content="#0b1020">
 
   <title>Mesba Mahib | Cybersecurity Portfolio</title>
 
@@ -28,7 +31,8 @@
 
     body {
       margin: 0;
-      font-family: Inter, system-ui, -apple-system, Segoe UI, sans-serif;
+      font-family: Inter, system-ui, -apple-system,
+        BlinkMacSystemFont, "Segoe UI", sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.65;
@@ -44,13 +48,18 @@
     }
 
     .wrap {
-      width: min(1000px, 92%);
+      width: min(1050px, 92%);
       margin: auto;
     }
 
     header {
       padding: 22px 0;
       border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      background: rgba(11, 16, 32, 0.95);
+      backdrop-filter: blur(12px);
+      z-index: 10;
     }
 
     nav {
@@ -63,19 +72,20 @@
 
     .brand {
       font-weight: 800;
-      letter-spacing: .04em;
+      letter-spacing: .05em;
       color: var(--text);
+      font-size: 1.1rem;
     }
 
     .links {
       display: flex;
-      gap: 18px;
+      gap: 22px;
       flex-wrap: wrap;
-      font-size: .92rem;
+      font-size: .95rem;
     }
 
     .hero {
-      padding: 88px 0 64px;
+      padding: 100px 0 75px;
     }
 
     .eyebrow {
@@ -83,35 +93,41 @@
       font-weight: 700;
       letter-spacing: .12em;
       text-transform: uppercase;
-      font-size: .78rem;
+      font-size: .8rem;
     }
 
     h1 {
-      font-size: clamp(2.5rem, 7vw, 4.7rem);
+      font-size: clamp(2.6rem, 7vw, 5rem);
       line-height: 1.08;
-      margin: 14px 0;
-      letter-spacing: -.04em;
+      margin: 18px 0;
+      letter-spacing: -.045em;
     }
 
     .lead {
-      max-width: 680px;
+      max-width: 720px;
       color: var(--muted);
-      font-size: 1.12rem;
+      font-size: 1.15rem;
     }
 
     .actions {
       display: flex;
-      gap: 12px;
+      gap: 14px;
       flex-wrap: wrap;
-      margin-top: 28px;
+      margin-top: 30px;
     }
 
     .btn {
       display: inline-block;
-      padding: 11px 17px;
-      border-radius: 9px;
+      padding: 12px 19px;
+      border-radius: 10px;
       border: 1px solid var(--accent);
       font-weight: 700;
+      transition: .2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      text-decoration: none;
     }
 
     .primary {
@@ -120,59 +136,78 @@
     }
 
     section {
-      padding: 44px 0;
+      padding: 55px 0;
       border-top: 1px solid var(--line);
+      scroll-margin-top: 85px;
     }
 
     h2 {
-      font-size: 1.7rem;
-      margin: 0 0 18px;
+      font-size: 1.8rem;
+      margin: 0 0 20px;
     }
 
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 15px;
-    }
-
-    .card {
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 20px;
-    }
-
-    .card h3 {
-      margin: 0 0 8px;
+    h3 {
+      margin-top: 0;
     }
 
     .muted {
       color: var(--muted);
     }
 
+    .grid {
+      display: grid;
+      grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+      gap: 17px;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 22px;
+      transition: .2s;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+    }
+
     .tag {
       display: inline-block;
       margin: 5px 5px 0 0;
-      padding: 5px 10px;
+      padding: 5px 11px;
       border: 1px solid var(--line);
       border-radius: 999px;
       color: var(--muted);
-      font-size: .85rem;
+      font-size: .82rem;
+    }
+
+    .learning-process {
+      color: var(--accent);
+      font-weight: 700;
+      margin-top: 18px;
     }
 
     footer {
-      padding: 28px 0 42px;
+      padding: 30px 0 42px;
       color: var(--muted);
       font-size: .9rem;
+      border-top: 1px solid var(--line);
     }
 
     @media (max-width: 560px) {
       .hero {
-        padding: 62px 0 46px;
+        padding: 65px 0 50px;
       }
 
       .links {
-        gap: 12px;
+        gap: 13px;
+      }
+
+      h1 {
+        font-size: 2.7rem;
       }
     }
   </style>
@@ -184,11 +219,13 @@
     <div class="wrap">
       <nav aria-label="Main navigation">
 
-        <a class="brand" href="#home">MESBA MAHIB</a>
+        <a class="brand" href="#home">
+          MESBA MAHIB
+        </a>
 
         <div class="links">
           <a href="#about">About</a>
-          <a href="#skills">Skills</a>
+          <a href="#skills">Learning</a>
           <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
         </div>
@@ -199,7 +236,7 @@
 
   <main>
 
-    <!-- HOME SECTION -->
+    <!-- HERO SECTION -->
     <section class="hero wrap" id="home" style="border:0">
 
       <div class="eyebrow">
@@ -212,127 +249,197 @@
       </h1>
 
       <p class="lead">
-        I’m a Computer Science student building a strong foundation
-        in networking, Linux, Windows, and cybersecurity.
-        I’m documenting my learning through practical labs and projects.
+        I'm a Computer Science student building a strong
+        foundation in networking, Linux, Windows, programming,
+        and cybersecurity. I believe in learning by doing,
+        documenting practical experience, and continuously
+        improving my technical skills.
       </p>
 
       <div class="actions">
 
         <a class="btn primary" href="#projects">
-          Explore my work
+          Explore My Work
         </a>
 
         <a class="btn"
            href="https://github.com/Mesbamahib007"
            target="_blank"
-           rel="noopener">
-          GitHub profile
+           rel="noopener noreferrer">
+          GitHub Profile
         </a>
 
       </div>
+
     </section>
+
 
     <!-- ABOUT SECTION -->
     <section id="about">
       <div class="wrap">
 
-        <h2>About me</h2>
+        <h2>About Me</h2>
 
         <p class="muted">
-          I’m currently strengthening my IT and cybersecurity fundamentals.
-          My learning approach is Learn → Practice → Build → Document → Present.
-          I aim to understand concepts properly, practise in safe lab environments,
-          and share evidence-based projects.
+          Hello! I'm Mesba Mahib, a Computer Science student
+          interested in cybersecurity, networking, system
+          administration, and technology.
+        </p>
+
+        <p class="muted">
+          Currently, I'm focusing on developing strong IT
+          fundamentals through structured learning, practical
+          exercises, and cybersecurity labs. My goal is to
+          understand how systems and networks work and how
+          they can be protected.
+        </p>
+
+        <p class="learning-process">
+          Learn → Practice → Build → Document → Present
         </p>
 
       </div>
     </section>
 
-    <!-- SKILLS SECTION -->
+
+    <!-- SKILLS / LEARNING SECTION -->
     <section id="skills">
       <div class="wrap">
 
-        <h2>Current learning areas</h2>
+        <h2>Current Learning Areas</h2>
+
+        <p class="muted">
+          Areas I'm currently studying and developing.
+        </p>
 
         <div class="grid">
 
           <article class="card">
             <h3>Networking</h3>
             <p class="muted">
-              TCP/IP, DNS, ports, protocols, and packet analysis fundamentals.
+              Learning TCP/IP, OSI model, DNS, ports,
+              protocols, routing, and packet analysis.
             </p>
-            <span class="tag">Learning & revising</span>
+            <span class="tag">Learning & Revising</span>
           </article>
 
           <article class="card">
             <h3>Linux</h3>
             <p class="muted">
-              Command line, files, processes, services, and system fundamentals.
+              Practising Linux commands, file systems,
+              processes, services, permissions, and
+              system fundamentals.
             </p>
-            <span class="tag">Learning & practising</span>
+            <span class="tag">Learning & Practising</span>
           </article>
 
           <article class="card">
             <h3>Windows</h3>
             <p class="muted">
-              Windows administration tools, services, logs, and security fundamentals.
+              Exploring Windows administration tools,
+              services, Event Viewer, system monitoring,
+              and security fundamentals.
             </p>
-            <span class="tag">In progress</span>
+            <span class="tag">In Progress</span>
           </article>
 
           <article class="card">
             <h3>Programming</h3>
             <p class="muted">
-              C fundamentals; planning to build Python skills for automation.
+              Developing programming fundamentals with C
+              and Java, with Python planned for future
+              cybersecurity automation.
             </p>
             <span class="tag">Developing</span>
+          </article>
+
+          <article class="card">
+            <h3>Cybersecurity</h3>
+            <p class="muted">
+              Studying security fundamentals, threats,
+              vulnerabilities, authentication, encryption,
+              and defensive security concepts.
+            </p>
+            <span class="tag">Building Foundations</span>
+          </article>
+
+          <article class="card">
+            <h3>Practical Labs</h3>
+            <p class="muted">
+              Learning through TryHackMe, LabEx, and
+              hands-on exercises in safe lab environments.
+            </p>
+            <span class="tag">Hands-on Learning</span>
           </article>
 
         </div>
       </div>
     </section>
 
-    <!-- PROJECTS SECTION -->
+
+    <!-- PROJECT SECTION -->
     <section id="projects">
       <div class="wrap">
 
-        <h2>Projects & lab notes</h2>
+        <h2>Projects & Lab Documentation</h2>
+
+        <p class="muted">
+          A collection of my learning journey, practical
+          exercises, technical notes, and future projects.
+        </p>
 
         <div class="grid">
 
           <article class="card">
 
-            <h3>TryHackMe & LabEx Learning Repository</h3>
+            <h3>TryHackMe & LabEx Repository</h3>
 
             <p class="muted">
-              A repository for cybersecurity learning notes and lab practice.
-              The contents will be reviewed and documented as the learning
-              journey progresses.
+              My cybersecurity learning repository for
+              lab exercises, technical notes, and practical
+              learning documentation.
             </p>
 
-            <a href="https://github.com/Mesbamahib007/try-hack-me-labex-/tree/main"
-               target="_blank"
-               rel="noopener">
-              View GitHub repository →
+            <a
+              href="https://github.com/Mesbamahib007/try-hack-me-labex-/tree/main"
+              target="_blank"
+              rel="noopener noreferrer">
+              View Repository →
             </a>
 
             <br>
 
-            <span class="tag">Learning repository</span>
+            <span class="tag">Learning Repository</span>
 
           </article>
 
+
           <article class="card">
 
-            <h3>Learning notes</h3>
+            <h3>Cybersecurity Portfolio</h3>
 
             <p class="muted">
-              Notes and observations will be published with clear scope,
-              screenshots where safe, and explanations of the results.
+              This website documents my technical learning,
+              development, practical work, and future
+              cybersecurity projects.
             </p>
 
-            <span class="tag">In progress</span>
+            <span class="tag">Personal Portfolio</span>
+
+          </article>
+
+
+          <article class="card">
+
+            <h3>Future Security Projects</h3>
+
+            <p class="muted">
+              Planning practical projects involving network
+              analysis, Linux administration, Windows
+              security monitoring, and Python automation.
+            </p>
+
+            <span class="tag">Planned</span>
 
           </article>
 
@@ -340,15 +447,59 @@
       </div>
     </section>
 
+
+    <!-- LEARNING PHILOSOPHY -->
+    <section id="approach">
+      <div class="wrap">
+
+        <h2>My Learning Approach</h2>
+
+        <div class="grid">
+
+          <article class="card">
+            <h3>01. Learn</h3>
+            <p class="muted">
+              Understand the concepts and fundamentals.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>02. Practice</h3>
+            <p class="muted">
+              Apply knowledge through practical exercises.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>03. Build</h3>
+            <p class="muted">
+              Create small projects based on what I learn.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>04. Document</h3>
+            <p class="muted">
+              Record findings, observations, and evidence.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+
     <!-- CONTACT SECTION -->
     <section id="contact">
       <div class="wrap">
 
-        <h2>Contact & profiles</h2>
+        <h2>Contact & Profiles</h2>
 
         <p class="muted">
-          For professional or learning-related collaboration,
-          connect through my public profiles.
+          Interested in technology, cybersecurity,
+          continuous learning, and professional
+          collaboration.
         </p>
 
         <div class="actions">
@@ -356,33 +507,30 @@
           <a class="btn"
              href="https://github.com/Mesbamahib007"
              target="_blank"
-             rel="noopener">
+             rel="noopener noreferrer">
             GitHub
           </a>
 
           <a class="btn"
              href="https://www.linkedin.com/in/mesba-mahib-3a71a6414/"
              target="_blank"
-             rel="noopener">
+             rel="noopener noreferrer">
             LinkedIn
           </a>
 
         </div>
-
-        <p class="muted">
-          Connect with me through my GitHub and LinkedIn profiles.
-        </p>
 
       </div>
     </section>
 
   </main>
 
+
   <!-- FOOTER -->
   <footer>
     <div class="wrap">
-      © <span id="year">2026</span> Mesba Mahib.
-      Built as a learning portfolio.
+      © 2026 Mesba Mahib. Built with curiosity and a
+      commitment to continuous learning.
     </div>
   </footer>
 
