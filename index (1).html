@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of a Computer Science student learning cybersecurity.">
+  <title>Mesba Mahib | Cybersecurity Portfolio</title>
+  <style>
+    :root { --bg:#0b1020; --panel:#121a2e; --text:#e8edf7; --muted:#a7b3c9; --accent:#65d6ad; --line:#26324a; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .wrap { width:min(1000px,92%); margin:auto; }
+    header { padding:22px 0; border-bottom:1px solid var(--line); }
+    nav { display:flex; justify-content:space-between; align-items:center; gap:18px; flex-wrap:wrap; }
+    .brand { font-weight:800; letter-spacing:.04em; color:var(--text); }
+    .links { display:flex; gap:18px; flex-wrap:wrap; font-size:.92rem; }
+    .hero { padding:88px 0 64px; }
+    .eyebrow { color:var(--accent); font-weight:700; letter-spacing:.12em; text-transform:uppercase; font-size:.78rem; }
+    h1 { font-size:clamp(2.5rem,7vw,4.7rem); line-height:1.08; margin:14px 0; letter-spacing:-.04em; }
+    .lead { max-width:680px; color:var(--muted); font-size:1.12rem; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:28px; }
+    .btn { display:inline-block; padding:11px 17px; border-radius:9px; border:1px solid var(--accent); font-weight:700; }
+    .primary { background:var(--accent); color:#07120f; }
+    section { padding:44px 0; border-top:1px solid var(--line); }
+    h2 { font-size:1.7rem; margin:0 0 18px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:15px; }
+    .card { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:20px; }
+    .card h3 { margin:0 0 8px; }
+    .muted { color:var(--muted); }
+    .tag { display:inline-block; margin:5px 5px 0 0; padding:5px 10px; border:1px solid var(--line); border-radius:999px; color:var(--muted); font-size:.85rem; }
+    footer { padding:28px 0 42px; color:var(--muted); font-size:.9rem; }
+    @media (max-width:560px) { .hero { padding:62px 0 46px; } .links { gap:12px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Main navigation">
+        <a class="brand" href="#home">MESBA MAHIB</a>
+        <div class="links">
+          <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home" style="border:0">
+      <div class="eyebrow">Computer Science Student · Cybersecurity Learner</div>
+      <h1>Learning how to<br>secure the digital world.</h1>
+      <p class="lead">I’m a Computer Science student building a strong foundation in networking, Linux, Windows, and cybersecurity. I’m documenting my learning through practical labs and projects.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore my work</a>
+        <a class="btn" href="https://github.com/Mesbamahib007" target="_blank" rel="noopener">GitHub profile</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <h2>About me</h2>
+        <p class="muted">I’m currently strengthening my IT and cybersecurity fundamentals. My learning approach is Learn → Practice → Build → Document → Present. I aim to understand concepts properly, practise in safe lab environments, and share evidence-based projects.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <h2>Current learning areas</h2>
+        <div class="grid">
+          <article class="card"><h3>Networking</h3><p class="muted">TCP/IP, DNS, ports, protocols, and packet analysis fundamentals.</p><span class="tag">Learning & revising</span></article>
+          <article class="card"><h3>Linux</h3><p class="muted">Command line, files, processes, services, and system fundamentals.</p><span class="tag">Learning & practising</span></article>
+          <article class="card"><h3>Windows</h3><p class="muted">Windows administration tools, services, logs, and security fundamentals.</p><span class="tag">In progress</span></article>
+          <article class="card"><h3>Programming</h3><p class="muted">C fundamentals; planning to build Python skills for automation.</p><span class="tag">Developing</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <h2>Projects & lab notes</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>TryHackMe & LabEx Learning Repository</h3>
+            <p class="muted">A repository for cybersecurity learning notes and lab practice. The contents will be reviewed and documented as the learning journey progresses.</p>
+            <a href="https://github.com/Mesbamahib007/try-hack-me-labex-/tree/main" target="_blank" rel="noopener">View GitHub repository →</a>
+            <br><span class="tag">Learning repository</span>
+          </article>
+          <article class="card">
+            <h3>Learning notes</h3>
+            <p class="muted">Notes and observations will be published with clear scope, screenshots where safe, and explanations of the results.</p>
+            <span class="tag">In progress</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Contact & profiles</h2>
+        <p class="muted">For professional or learning-related collaboration, connect through my public profiles.</p>
+        <div class="actions">
+          <a class="btn" href="https://github.com/Mesbamahib007" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/mesba-mahib-3a71a6414/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <p class="muted">Replace the placeholder links before publishing. Avoid adding your home address, student ID, personal phone number, or other private details.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">© <span id="year">2026</span> Mesba Mahib. Built as a learning portfolio.</div></footer>
+</body>
+</html>
